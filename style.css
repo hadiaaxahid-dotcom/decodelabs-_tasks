@@ -1,0 +1,28 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #E0EBEB
+}
+form{
+    display: inline-block;
+}
+.search-form input {
+    padding-left: 35px; /* leave space for the icon */
+    height: 35px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    outline: none;
+    font-size: 16px;
+    background-image: url("https://www.citypng.com/public/uploads/preview/download-black-search-icon-button-png-7017516949749341050xfl088.png");
+    background-size: 20px;
+    background-repeat: no-repeat;
+    background-position: 8px center; /* position of icon */
+  }
+  a{
+    color: black;
+  }
+  #t{
+    margin: 0 auto;
+    text-align: center;
+  }
